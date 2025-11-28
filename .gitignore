@@ -1,0 +1,5 @@
+venv/
+.venv/
+
+Roba.py 
+config.py
